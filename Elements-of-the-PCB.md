@@ -10,7 +10,7 @@
 
 4. _VOLUME -_ button: In tunning mode, press this button to decrease the volume level. In memory manager mode, press this button to load the station stored in the selected memory slot. 
 
-5. _MEM_ button: Push this button to open or close the memory manager. In memory manager mode, the seven-segment display indicates the memory slot number with the prefix "_S_" (for example, "_S 1_" indicates the 1st slot of the memory manager).
+5. _MEM_ button: Push this button to open or close the memory manager. In memory manager mode, the seven-segment display indicates the memory slot number with the prefix `S` (for example, `S 1` indicates the 1st slot of the memory manager).
 
 6. FM stereo indicator.
 
