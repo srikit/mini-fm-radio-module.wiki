@@ -12,7 +12,7 @@ This receiver module got ten station program memory. To store the FM stations in
 
 1. Tune the receiver to the desired station using the _UP_ or _DOWN_ buttons.
 2. Press the _MEM_ button to open the memory manager.
-3. Select the memory slot using the _UP_ or _DOWN_ buttons. In memory manager mode, the seven-segment display indicates the memory slot number with the prefix "_S_".
+3. Select the memory slot using the _UP_ or _DOWN_ buttons. In memory manager mode, the seven-segment display indicates the memory slot number with the prefix `S`.
 4. Press _+_ button to save the station.
 
 ### Loading a programmed stations
@@ -20,6 +20,6 @@ This receiver module got ten station program memory. To store the FM stations in
 To recall the programmed FM station, follow the steps below:
 
 1. Press the _MEM_ button to open the memory manager.
-2. Select the memory slot using the _UP_ or _DOWN_ buttons. In memory manager mode, the seven-segment display indicates the memory slot number with the prefix "_S_".
+2. Select the memory slot using the _UP_ or _DOWN_ buttons. In memory manager mode, the seven-segment display indicates the memory slot number with the prefix `S`.
 3. Press _-_ button to load the FM station from the selected memory slot.
 4. If the selected slot is empty, the receiver module got tunes to the lower limit of the FM band. 
