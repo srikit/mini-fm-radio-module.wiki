@@ -22,11 +22,11 @@
 
 ![PCB Bottom view](images/fm-radio-mod-back-comp.jpg)
 
-9. Antenna connector.
+9. Connector to attach an external wire antenna.
 
-10. Firmware upload jumper.
+10. Firmware upload jumper. (Refer [Firmware](Firmware) section of this documentation for more details.)
 
-11. Connector to provide 5V - 9V DC input.
+11. Connector to provide 5V to 9V DC input.
 
 12. Stereo audio output terminal.
 
