@@ -21,3 +21,13 @@
 ### Bottom side
 
 ![PCB Bottom view](images/fm-radio-mod-back-comp.jpg)
+
+9. Antenna connector.
+
+10. Firmware upload jumper.
+
+11. Connector to provide 5V - 9V DC input.
+
+12. Stereo audio output terminal.
+
+13. In-circuit programming port to attach the ST-LINK/V2 USB debugger/programmer. (Refer [Firmware](Firmware) section of this documentation for more details.)
