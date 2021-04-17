@@ -1,6 +1,6 @@
 ### Building the firmware
 
-Following software and hardware components are necessary to compile the clock module firmware:
+Following software and hardware components are necessary to compile the FM stereo receiver module firmware:
 
 * ST-LINK/V2 USB debugger / programmer.
 * 2.54mm 4 pin pogo probe cable / adapter.
