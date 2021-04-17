@@ -22,6 +22,8 @@ The compiled firmware files are also available to download at the [release](http
 
 To flash the firmware attach ST-LINK/V2 USB programmer to the _J201_ using a 4-pin pogo probe cable. 
 
+![Firmware upload ports](images/bottom-pcb-firmware.jpg)
+
 If the STM8S003 chip is not flash with this firmware before, issue the following commands to update the option bytes of the MCU:
 
       make fuse
