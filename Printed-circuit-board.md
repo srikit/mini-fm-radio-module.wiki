@@ -17,6 +17,8 @@ The parameters to manufacture the PCB is in the below table:
 
 **Front view:**
 
-
+[[images/pcb-top-render.jpg]]
 
 **Back view:**
+
+[[images/pcb-bottom-render.jpg]]
