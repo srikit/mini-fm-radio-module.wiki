@@ -1,4 +1,4 @@
-![FM stereo receiver module](images/mini-fm-radio-doc.jpg)
+![FM stereo receiver module](images/mini-fm-radio-doc-v2.jpg)
 
 This is an RDA5807 based FM stereo radio module. This module is designed to replace old, low-voltage, analog FM stereo receiver modules. Like many digital receivers, this module also got auto scanning, station memory, and digital volume control. This module can driver using 5V to 9V DC power source.
 
